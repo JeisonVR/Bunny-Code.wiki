@@ -17,25 +17,26 @@ En Colombia no existe clara regulación acerca de la electrónica existente dent
 
 ## * Certificaciones para juguetes
 
-Artículo 5 de la resolución 3388 de 2008 establece: 
+**Artículo 5 de la resolución 3388 de 2008** establece: 
 
-Los juguetes y sus partes, así como sus uniones, para el caso de juguetes desmontables, deberán tener la resistencia mecánica y la estabilidad suficiente para soportar las tensiones debidas al uso, sin roturas o deformaciones que puedan causar heridas.
-Los bordes accesibles, salientes, cuerdas, cables y fijaciones de los juguetes deben diseñarse y construirse de manera que el contacto con ellos no presente riesgos de lesiones corporales.
+Los juguetes y sus partes, así como sus uniones, para el caso de juguetes desmontables, deberán tener la resistencia mecánica y la estabilidad suficiente para soportar las tensiones debidas al uso, sin roturas o deformaciones que puedan causar heridas. Los bordes accesibles, salientes, cuerdas, cables y fijaciones de los juguetes deben diseñarse y construirse de manera que el contacto con ellos no presente riesgos de lesiones corporales.
 Los juguetes deberán concebirse y fabricarse de forma que se reduzcan al mínimo los riesgos de heridas que puedan ser provocados por el movimiento de sus partes.
 Los juguetes deberán ser diseñados y fabricados de forma que su ingestión inhalación, contacto con la piel, las mucosas o los ojos, no presenten riesgo para la salud o peligros de heridas, en caso de su utilización.
-La biodisponibilidad diaria resultante del uso de los juguetes no deberá exceder de:
-0.2 μ g de antimonio
-0.1μ g de arsénico
-25 μ g de bario
-0.6 μ g de cadmio
-0.3 μ g de cromo
-0.7 μ g de plomo
-0.5 μ g de mercurio
-5.0μ g de selenio
-6. Los juguetes no deberán ser explosivos o contener elementos o sustancias que puedan explotar.
-7. Los juguetes que contengan elementos que produzcan calor deberán construirse de tal forma que la temperatura máxima que alcance cualquier superficie de contacto, no pueda provocar quemadura al tocarlas.
 
-El Artículo 6 establece los requisitos respecto a los materiales con los cuales se construya el juguete:
+La biodisponibilidad diaria resultante del uso de los juguetes no deberá exceder de:
+* 0.2 μ g de antimonio
+* 0.1μ g de arsénico
+* 25 μ g de bario
+* 0.6 μ g de cadmio
+* 0.3 μ g de cromo
+* 0.7 μ g de plomo
+* 0.5 μ g de mercurio
+* 5.0μ g de selenio
+* Los juguetes no deberán ser explosivos o contener elementos o sustancias que puedan explotar.
+* Los juguetes que contengan elementos que produzcan calor deberán construirse de tal forma que la temperatura máxima que 
+  alcance cualquier superficie de contacto, no pueda provocar quemadura al tocarlas.
+
+El **Artículo 6** establece los requisitos respecto a los materiales con los cuales se construya el juguete:
 No se quemen al quedar expuestos a una llama o chispa u otra fuente potencial de fuego;
 No sean fácilmente inflamables (la llama se apaga tan pronto como se retiren del foco del fuego);
 Si arden lo hagan lentamente y con poca velocidad de propagación de la llama.
