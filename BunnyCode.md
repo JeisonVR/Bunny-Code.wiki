@@ -4,6 +4,8 @@ BunnyCode es una herramienta que permite desarrollar el pensamiento lógico en n
 
 ## Componentes del sistema
 
+![sistema](https://user-images.githubusercontent.com/26826268/40385974-0b809e88-5dce-11e8-8769-8baeac62cc60.PNG)
+
 * ### Set de instrucciones
 
 La programación tangible se desarrolla con Bunny Code gracias a la conexión secuencial de un set de instrucciones, el cual está implementado en forma de fichas plásticas que pueden ser conectadas entre si. Cada una de las fichas representa una instrucción, el inicio y el fin del algoritmo implementado. También se tienen fichas que representan distintos apartes de alguna historia o cuento infantil, que conectándose apropiadamente permiten escuchar la narración de dicha historia. A continuación se muestran las diferentes instrucciones con las que cuenta el sistema:
