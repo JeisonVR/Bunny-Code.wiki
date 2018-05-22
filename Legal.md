@@ -1,6 +1,6 @@
 Bunny-Code es un producto que puede ser clasificado como un Juguete Electrónico con fines educativos. Por lo anterior, existen ciertos requisitos y certificaciones que el producto debe cumplir para poder ser comercializado tanto en Colombia como en los Estados Unidos sin presentar inconvenientes legales por motivos principalmente de inseguridad en los usuarios.
 
-1. # CERTIFICACIONES PARA COLOMBIA
+## CERTIFICACIONES PARA COLOMBIA
 
 Teniendo en cuenta las leyes colombianas y los reglamentos del Ministerio de la Protección Social, a continuación se presentan los requisitos que deben cumplir “los juguetes, sus componentes y accesorios, que se fabriquen, importen, exporten, almacenen y comercialicen en el territorio nacional”.
 
@@ -9,8 +9,7 @@ Estos requisitos deben estar avalados por un organismo certificador acreditado y
 
 Actualmente en Colombia no hay laboratorio acreditados que ejecuten los ensayos para la certificación por lo que los organismos certificadores requieren que los juguetes sean enviados a otro país donde existan dichos laboratorios, para verificar el cumplimiento y asi emitir la certificación. El costo aproximado de la certificación del juguete es de $3’500.000 a $4’000.000, este valor no tiene en cuenta los gastos de envío al país donde se realicen los ensayos. Si alguno de los ensayos no tiene resultados satisfactorios se deben repetir los ensayos y esto tendrá un costo adicional al inicial.
 
-
-1.1 ## Certificaciones Electrónicas
+### * Certificaciones Electrónicas
 
 En Colombia no existe clara regulación acerca de la electrónica existente dentro de un producto para ser comercializado, sin embargo, el fabricante debe velar por la integridad de su producto y garantizar la seguridad de sus usuarios mientras hacen uso del mismo, más aún cuando los principales usuarios son niños como en el caso de Bunny-Code. No obstante, el Artículo 7 de la resolución 3388 de 2008 establece: 
 
