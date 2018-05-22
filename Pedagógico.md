@@ -6,9 +6,9 @@ Dentro del equipo de pedagogía se tiene como objetivo analizar los resultados d
 ### Definiciones previas
 Con base a los planes educativos del país se definen los detalles más importantes para posibilitar el desarrollo del proyecto dentro de un entorno regional.
 
-#### 1. Derechos Básicos de Aprendizaje 
+#### 1. Derechos Básicos de Aprendizaje (DBA) 
 
-(DBA) ![derechos](https://user-images.githubusercontent.com/26826268/40387987-e6e2d7e8-5dd3-11e8-9f19-fa7002b021da.jpg)
+![derechos](https://user-images.githubusercontent.com/26826268/40387987-e6e2d7e8-5dd3-11e8-9f19-fa7002b021da.jpg)
 
 Los DBAs son un conjunto de aprendizajes que tienen derecho a recibir los niños y jóvenes. Hacen parte del sistema educativo colombiano. Esto concierne a todos los estudiantes desde transición hasta undécimo.​ Estos plantean elementos para la construcción de rutas de aprendizaje año a año de educación, y pueden ser utilizados para el desarrollo de propuestas curriculares.​
 
@@ -72,17 +72,20 @@ Ahora, se hace un bagaje al currículo educativo de algunos de los lugares más 
 La ley establece que la educación es obligatoria y gratuita para todos los niños desde los 7 hasta los 16 años.
 
 * **Educación Básica:** Es obligatoria y común para todos.​
-* **​Educación Secundaria:** Tiene un enfoque académico o profesional.​
+* **​Educación Secundaria:** Tiene un enfoque académico o profesional.
+​
 ​* **Educación Superior​:** Impartida en las universidades y escuelas politécnicas. ​
 
 **Currículo de educación infantil en Finlandia**
 
 **Educación y el Cuidado de la Infancia (1 a 6 años)**
+
 **Objetivos:**​
 Completar satisfactoriamente las necesidades de cuidado que tiene el niño/a a lo largo del día.​
 Proporcionar al niño/a todo lo necesario para alcanzar una serie de objetivos. ​
 
 **Educación Pre-escolar (6 a 7 años)**
+
 **Objetivos:​**
 * Los niños se interesarán por la naturaleza y se formarán una idea de su dependencia con respecto a ella y de su responsabilidad tanto sobre la naturaleza como sobre el entorno artificial.​
 * Promover la positividad y optimismo ante un auto-concepto del niño/a, además de fomentar las aptitudes para aprender a aprender.​
@@ -123,7 +126,7 @@ Es opcional y se da con el objetivo de facilitar el ingreso a la escuela a los 6
 
 **Objetivos del currículo nacional**
 
-* **Desarrollo múltiple del niño: **Todas las habilidades y el potencial del niño se dan a desarrollar.​
+* **Desarrollo múltiple del niño:** Todas las habilidades y el potencial del niño se dan a desarrollar.​
 * **Competencias sociales:** Con énfasis en la creación de lazos de amistad.​
 * **Competencias lingüísticas:** No hacia lenguas extranjeras, pero sí al desarrollo de la comunicación.​
 * **Cuerpo y deporte:** Mientras más joven, más educativa se vuelven las competencias deportivas.​
@@ -168,7 +171,9 @@ Año 5: Zonas horarias, sistemas coordenados, operaciones matemáticas con núme
 **Diseño curricular programa Buenos Aires**
 
 **1. Tecnología enfocada al software​**
+
 **Propósitos:**​
+
 * Variedades de situaciones didácticas que permitan a los alumnos interactuar con las computadores y sus software de forma tal que, mediante el uso , la experimentación y la producción de tareas, se promuevan las competencias básicas esperables en el primer ciclo.​
 * Múltiples situaciones escolares en las cuales se utilicen herramientas informáticas, como los procesadores de textos y sus graficadores, que permitan a los alumnos incorporar a sus prácticas escolares herramientas de producción textual y gráfica de uso frecuente.
 
@@ -177,7 +182,9 @@ Año 5: Zonas horarias, sistemas coordenados, operaciones matemáticas con núme
 * Comprender y utilizar un lenguaje técnico informático mínimo de las partes observables de la computadora para comunicar sus ideas entre pares o a los docentes.
 
 **2. Matemáticas**
+
 **Propósitos:**
+
 * Fomentar la interacción entre los alumnos para que aprendan a cooperar, a asumir responsabilidades para una tarea en común, participando de ésta manera en la producción colectiva del conocimiento matemático en el aula.​
 * Crear las condiciones que permitan a los alumnos participar en la resolución de problemas sin que el éxito inmediato sea el objetivo central, valorando en su lugar de intercambio, la discusión, al análisis de los aciertos y los errores como parte del proceso de resolución.
 
