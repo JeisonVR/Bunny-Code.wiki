@@ -1,13 +1,13 @@
-Equipo Pedagógico
+## Equipo Pedagógico
 
-Resumen
-Dentro del equipo de pedagogía se tiene como objetivo analizar los resultados del proyecto en materia educativa para los niños entre 4 a 6 años. Además se observa el impacto de los Storylines del conejo en el aprendizaje secuencial y lógico que se desea desarrollar con el sistema. Recordemos de que el proyecto se basa en el concepto de programación tangible para niños, donde se quiere log
-rar que ellos adquieran ciertas capacidades de lógica de programación. Finalmente, nuestro objetivo principal es encargarnos de crear las actividades con el conejo para la realización de los videotutoriales; sumado a la descripción previa que se le debe hacer a los educadores.
-Definiciones previas
+### Resumen
+Dentro del equipo de pedagogía se tiene como objetivo analizar los resultados del proyecto en materia educativa para los niños entre 4 a 6 años. Además se observa el impacto de los Storylines del conejo en el aprendizaje secuencial y lógico que se desea desarrollar con el sistema. Recordemos de que el proyecto se basa en el concepto de programación tangible para niños, donde se quiere lograr que ellos adquieran ciertas capacidades de lógica de programación. Finalmente, nuestro objetivo principal es encargarnos de crear las actividades con el conejo para la realización de los videotutoriales; sumado a la descripción previa que se le debe hacer a los educadores.
+
+### Definiciones previas
 Con base a los planes educativos del país se definen los detalles más importantes para posibilitar el desarrollo del proyecto dentro de un entorno regional.
 
-1. Derechos Básicos de Aprendizaje (DBA)
-derechos-basicos-de-aprendizaje-colombia-v2-1-638.jpg
+#### 1. Derechos Básicos de Aprendizaje (DBA) ![derechos](https://user-images.githubusercontent.com/26826268/40387987-e6e2d7e8-5dd3-11e8-9f19-fa7002b021da.jpg)
+
 Los DBAs son un conjunto de aprendizajes que tienen derecho a recibir los niños y jóvenes. Hacen parte del sistema educativo colombiano. Esto concierne a todos los estudiantes desde transición hasta undécimo.​ Estos plantean elementos para la construcción de rutas de aprendizaje año a año de educación, y pueden ser utilizados para el desarrollo de propuestas curriculares.​
 1.1 Grado Transición:
 Toma de decisiones​
