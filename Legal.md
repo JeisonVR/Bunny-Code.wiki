@@ -4,8 +4,8 @@ Bunny-Code es un producto que puede ser clasificado como un Juguete Electrónico
 ![co](https://user-images.githubusercontent.com/26826268/40387085-40b4a678-5dd1-11e8-9a5c-0785c55ac564.png)
 ![fcc](https://user-images.githubusercontent.com/26826268/40387086-40ea4a44-5dd1-11e8-9cbc-e164bf0d6238.png)
 ![rohs](https://user-images.githubusercontent.com/26826268/40387087-41178392-5dd1-11e8-9dc6-b59abe2c8018.png)
-![ue](https://user-images.githubusercontent.com/26826268/40387089-413fc9c4-5dd1-11e8-9d5c-104023094ae8.png)
-![us](https://user-images.githubusercontent.com/26826268/40387090-4167c672-5dd1-11e8-8962-44a7fbf76e56.png)
+
+
 ![weee](https://user-images.githubusercontent.com/26826268/40387091-41914c5e-5dd1-11e8-81e7-e50328654294.png)
 
 ## CERTIFICACIONES PARA COLOMBIA ![co](https://user-images.githubusercontent.com/26826268/40387085-40b4a678-5dd1-11e8-9a5c-0785c55ac564.png)
@@ -49,11 +49,9 @@ No sean fácilmente inflamables (la llama se apaga tan pronto como se retiren de
 Si arden lo hagan lentamente y con poca velocidad de propagación de la llama.
 Que cualquiera que sea la composición química del juguete, haya sufrido un tratamiento tendiente a retrasar el proceso de combustión;
 
+## CERTIFICACIONES PARA ESTADOS UNIDOS ![us](https://user-images.githubusercontent.com/26826268/40387090-4167c672-5dd1-11e8-8962-44a7fbf76e56.png)
 
-
-2. # CERTIFICACIONES PARA ESTADOS UNIDOS
-
-2.1 ## Certificaciones Electrónicas
+### Certificaciones Electrónicas
 
 El certificado de declaración de conformidad FCC se aplica a productos electrónicos fabricados o vendidos en EUA, el cual certifica que la interferencia electromagnética del dispositivo está por debajo de los límites aprobados por FCC. Aplica para dispositivos con emisiones en la banda de 9 kHz to 3000 GHz. 
 
@@ -70,7 +68,7 @@ FCC reconoce 289 organismos de certificación de telecomunicaciones alrededor de
 
 Al igual que la certificación de producto el resultado final de este proceso es un documento donde se especifica que la tarjeta cumple los requisitos FCC y la tarjeta recibe un número de certificación.
 
-2.2 ## Certificaciones para juguetes
+### Certificaciones para juguetes
 
 En Estados Unidos la certificación del producto está regulada por la CPSC Consumer Product Safety Commission, allí se estipula que los juguetes deben cumplir con el estándar ASTM F963-16. En Estados Unidos se da la posibilidad de que la declaración de conformidad la realice el mismo fabricante por lo que: 
 
@@ -87,8 +85,7 @@ Ftalatos: 3 sustancias que han sido restringidas para cualquier juguete contenie
 
 Está prohibida la venta de "cualquier juguete que pueda ser colocado en la boca de un niño y que contenga concentraciones de más de 0.1% de Diisononyl phthalate (DINP), Diisodecyl phthalate (DIDP), Di-n-octyl phthalate (DnOP)
 
+## CERTIFICACIONES PARA OTROS PAÍSES ![ue](https://user-images.githubusercontent.com/26826268/40387089-413fc9c4-5dd1-11e8-9d5c-104023094ae8.png)
 
-3. # CERTIFICACIONES PARA OTROS PAÍSES 
 
-
-3.1 ## Certificaciones Electrónicas
+### Certificaciones Electrónicas
