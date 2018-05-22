@@ -77,13 +77,15 @@ Identificar las secciones del Estándar que aplica al producto
 Llevar a cabo las pruebas, según los requerimientos identificados con anterioridad, en laboratorios CPSC aceptados
 
 Algunos requisitos aplicables al proyecto son:
-Eléctricos: Entrada de energía. El flujo de corriente en un juguete sin un elemento de calentamiento no debe exceder el 110 por ciento del valor nominal, y no debe exceder los 5.5 amperios, a la tensión nominal. La potencia de entrada a un juguete con un elemento calefactor no debe exceder el 105 por ciento del valor nominal al voltaje nominal
-Resistencia dieléctrica: Un juguete debe ser capaz de soportar sin avería durante 1 minuto un potencial esencialmente sinusoidal de 60 ciclos por segundo (60 hercios) de 1,000 voltios aplicado entre las partes vivas y cualquier pieza de metal muerto.
-Todas las partes accesibles de un juguete deben ser probadas en busca de corriente de fuga.
-Motores: Un motor proporcionado como parte de un juguete debe ser capaz de conducir su carga normal máxima en el juguete sin introducir ninguna condición potencialmente peligrosa.
-Ftalatos: 3 sustancias que han sido restringidas para cualquier juguete conteniendo concentraciones de más de 0.1% de Di-(2-ethylhexyl) phthalate (DEHP), Dibutyl phthalate (DBP), Benzyl butyl phthalate (BBP).
 
-Está prohibida la venta de "cualquier juguete que pueda ser colocado en la boca de un niño y que contenga concentraciones de más de 0.1% de Diisononyl phthalate (DINP), Diisodecyl phthalate (DIDP), Di-n-octyl phthalate (DnOP)
+* **Eléctricos:** Entrada de energía. El flujo de corriente en un juguete sin un elemento de calentamiento no debe exceder el 110 por ciento del valor nominal, y no debe exceder los 5.5 amperios, a la tensión nominal. La potencia de entrada a un juguete con un elemento calefactor no debe exceder el 105 por ciento del valor nominal al voltaje nominal
+
+* **Resistencia dieléctrica:** Un juguete debe ser capaz de soportar sin avería durante 1 minuto un potencial esencialmente sinusoidal de 60 ciclos por segundo (60 hercios) de 1,000 voltios aplicado entre las partes vivas y cualquier pieza de metal muerto.
+Todas las partes accesibles de un juguete deben ser probadas en busca de corriente de fuga.
+
+* **Motores:** Un motor proporcionado como parte de un juguete debe ser capaz de conducir su carga normal máxima en el juguete sin introducir ninguna condición potencialmente peligrosa.
+
+* **Ftalatos:** 3 sustancias que han sido restringidas para cualquier juguete conteniendo concentraciones de más de 0.1% de Di-(2-ethylhexyl) phthalate (DEHP), Dibutyl phthalate (DBP), Benzyl butyl phthalate (BBP). Está prohibida la venta de "cualquier juguete que pueda ser colocado en la boca de un niño y que contenga concentraciones de más de 0.1% de Diisononyl phthalate (DINP), Diisodecyl phthalate (DIDP), Di-n-octyl phthalate (DnOP)
 
 ## CERTIFICACIONES PARA OTROS PAÍSES ![ue](https://user-images.githubusercontent.com/26826268/40387089-413fc9c4-5dd1-11e8-9d5c-104023094ae8.png)
 
