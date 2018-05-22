@@ -1,10 +1,4 @@
-Bunny-Code es un producto que puede ser clasificado como un Juguete Electrónico con fines educativos. Por lo anterior, existen ciertos requisitos y certificaciones que el producto debe cumplir para poder ser comercializado tanto en Colombia como en los Estados Unidos sin presentar inconvenientes legales por motivos principalmente de inseguridad en los usuarios.
-
-![ce](https://user-images.githubusercontent.com/26826268/40387084-4083b57c-5dd1-11e8-93c7-f897a2e5bf67.png)
-![co](https://user-images.githubusercontent.com/26826268/40387085-40b4a678-5dd1-11e8-9a5c-0785c55ac564.png)
-![fcc](https://user-images.githubusercontent.com/26826268/40387086-40ea4a44-5dd1-11e8-9cbc-e164bf0d6238.png)
-![rohs](https://user-images.githubusercontent.com/26826268/40387087-41178392-5dd1-11e8-9dc6-b59abe2c8018.png)
-
+Bunny-Code es un producto que puede ser clasificado como un Juguete Electrónico con fines educativos. Por lo anterior, existen ciertos requisitos y certificaciones que el producto debe cumplir para poder ser comercializado tanto en Colombia como en los Estados Unidos sin presentar inconvenientes legales por motivos principalmente de inseguridad en los usuarios
 
 ![weee](https://user-images.githubusercontent.com/26826268/40387091-41914c5e-5dd1-11e8-81e7-e50328654294.png)
 
@@ -68,6 +62,8 @@ FCC reconoce 289 organismos de certificación de telecomunicaciones alrededor de
 
 Al igual que la certificación de producto el resultado final de este proceso es un documento donde se especifica que la tarjeta cumple los requisitos FCC y la tarjeta recibe un número de certificación.
 
+![fcc](https://user-images.githubusercontent.com/26826268/40387086-40ea4a44-5dd1-11e8-9cbc-e164bf0d6238.png)
+
 ### Certificaciones para juguetes
 
 En Estados Unidos la certificación del producto está regulada por la CPSC Consumer Product Safety Commission, allí se estipula que los juguetes deben cumplir con el estándar ASTM F963-16. En Estados Unidos se da la posibilidad de que la declaración de conformidad la realice el mismo fabricante por lo que: 
@@ -89,5 +85,7 @@ Todas las partes accesibles de un juguete deben ser probadas en busca de corrien
 
 ## CERTIFICACIONES PARA OTROS PAÍSES ![ue](https://user-images.githubusercontent.com/26826268/40387089-413fc9c4-5dd1-11e8-9d5c-104023094ae8.png)
 
-
 ### Certificaciones Electrónicas
+
+![ce](https://user-images.githubusercontent.com/26826268/40387084-4083b57c-5dd1-11e8-93c7-f897a2e5bf67.png)
+![rohs](https://user-images.githubusercontent.com/26826268/40387087-41178392-5dd1-11e8-9dc6-b59abe2c8018.png)
