@@ -81,6 +81,7 @@ La ley establece que la educación es obligatoria y gratuita para todos los niñ
 **Educación y el Cuidado de la Infancia (1 a 6 años)**
 
 **Objetivos:**​
+
 Completar satisfactoriamente las necesidades de cuidado que tiene el niño/a a lo largo del día.​
 Proporcionar al niño/a todo lo necesario para alcanzar una serie de objetivos. ​
 
