@@ -1,1 +1,2 @@
-Welcome to the Bunny-Code wiki!
+# Bunny Code
+
