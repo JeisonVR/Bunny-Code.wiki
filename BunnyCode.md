@@ -1,0 +1,3 @@
+![bunny](https://user-images.githubusercontent.com/26826268/40385558-989442fe-5dcc-11e8-8317-562ee0de53f8.png)
+
+BunnyCode es una herramienta que permite desarrollar el pensamiento lógico en niños desde temprana edad, ésto a través de la programación tangible, con la cual se pueden implementar simples programas de computador sin que el niño deba aprender toda la sintaxis de un lenguaje de programación.
