@@ -1,6 +1,14 @@
 Bunny-Code es un producto que puede ser clasificado como un Juguete Electrónico con fines educativos. Por lo anterior, existen ciertos requisitos y certificaciones que el producto debe cumplir para poder ser comercializado tanto en Colombia como en los Estados Unidos sin presentar inconvenientes legales por motivos principalmente de inseguridad en los usuarios.
 
-## CERTIFICACIONES PARA COLOMBIA
+![ce](https://user-images.githubusercontent.com/26826268/40387084-4083b57c-5dd1-11e8-93c7-f897a2e5bf67.png)
+![co](https://user-images.githubusercontent.com/26826268/40387085-40b4a678-5dd1-11e8-9a5c-0785c55ac564.png)
+![fcc](https://user-images.githubusercontent.com/26826268/40387086-40ea4a44-5dd1-11e8-9cbc-e164bf0d6238.png)
+![rohs](https://user-images.githubusercontent.com/26826268/40387087-41178392-5dd1-11e8-9dc6-b59abe2c8018.png)
+![ue](https://user-images.githubusercontent.com/26826268/40387089-413fc9c4-5dd1-11e8-9d5c-104023094ae8.png)
+![us](https://user-images.githubusercontent.com/26826268/40387090-4167c672-5dd1-11e8-8962-44a7fbf76e56.png)
+![weee](https://user-images.githubusercontent.com/26826268/40387091-41914c5e-5dd1-11e8-81e7-e50328654294.png)
+
+## CERTIFICACIONES PARA COLOMBIA ![co](https://user-images.githubusercontent.com/26826268/40387085-40b4a678-5dd1-11e8-9a5c-0785c55ac564.png)
 
 Teniendo en cuenta las leyes colombianas y los reglamentos del Ministerio de la Protección Social, a continuación se presentan los requisitos que deben cumplir “los juguetes, sus componentes y accesorios, que se fabriquen, importen, exporten, almacenen y comercialicen en el territorio nacional”.
 
