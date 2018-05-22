@@ -59,7 +59,6 @@ Agua
 * **Objetivo:** Ayudar a la disminución de gases de efecto invernadero y al mismo tiempo generar abono para los cultivos. En el colegio se puede tener un centro de compostaje para mostrar que los desechos de comida sirven para generar nutrientes para las plantas.
 
 * **Sensores:**
-
 CO2 (SEN0193)
 Existen varios sensores de este tipo, precio: 2.5USD - 4USD
 Elementos
@@ -78,8 +77,8 @@ Espacio dedicado a mantener el compost
 * **Objetivo:** ---
 
 
-Sensores:
+* **Sensores:**
 TODO
 
-Elementos:
+* **Elementos:**
 TODO
