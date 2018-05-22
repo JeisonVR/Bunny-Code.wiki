@@ -145,11 +145,11 @@ Es opcional y se da con el objetivo de facilitar el ingreso a la escuela a los 6
 
 **Competencias en matemáticas (Primaria y BS)**
 
-Año 1: Números del 1 al 10, Ordenar los números del 1 al 20. Operaciones básicas y noción del tiempo​
-Año 2: Multiplicación y división. Descripción de una posición, pictogramas, comparación de distancias, contar del 1 al 100 y diagrama de barras.​
-Año 3: Figuras geométricas, fracciones, áreas y volúmenes​
-Año 4: Noción de decimales, porcentajes, y creación de figuras en 3D y 2D.​
-Año 5: Zonas horarias, sistemas coordenados, operaciones matemáticas con números mayores a 99999, inicio de resolución de problemas con contexto social.
+* **Año 1:** Números del 1 al 10, Ordenar los números del 1 al 20. Operaciones básicas y noción del tiempo​
+* **Año 2:** Multiplicación y división. Descripción de una posición, pictogramas, comparación de distancias, contar del 1 al 100 y diagrama de barras.​
+* **Año 3:** Figuras geométricas, fracciones, áreas y volúmenes​
+* **Año 4:** Noción de decimales, porcentajes, y creación de figuras en 3D y 2D.​
+* **Año 5:** Zonas horarias, sistemas coordenados, operaciones matemáticas con números mayores a 99999, inicio de resolución de problemas con contexto social.
 
 **Competencias en lenguaje (Primaria y BS)**
 
