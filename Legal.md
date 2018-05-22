@@ -15,7 +15,7 @@ En Colombia no existe clara regulación acerca de la electrónica existente dent
 
 " La tensión eléctrica de los juguetes y de sus piezas, que funcionan con electricidad no podrá exceder de 24 voltios; y las partes del juguete en contacto, o que puedan entrar en contacto con una fuente de electricidad, capaz de provocar una descarga eléctrica, así como los cables u otros conductores por los que se lleve la electricidad a tales partes, deberán estar suficientemente aislados y protegidos mecánicamente para evitar el riesgo de descarga."
 
-## * Certificaciones para juguetes
+##3 * Certificaciones para juguetes
 
 **Artículo 5 de la resolución 3388 de 2008** establece: 
 
