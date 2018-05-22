@@ -75,7 +75,7 @@ La ley establece que la educación es obligatoria y gratuita para todos los niñ
 ​* **Educación Superior​:** Impartida en las universidades y escuelas politécnicas. ​
 ##### Currículo de educación infantil en Finlandia
 
-###### Educación y el Cuidado de la Infancia (1 a 6 años)
+**Educación y el Cuidado de la Infancia (1 a 6 años)**
 **Objetivos:**​
 Completar satisfactoriamente las necesidades de cuidado que tiene el niño/a a lo largo del día.​
 Proporcionar al niño/a todo lo necesario para alcanzar una serie de objetivos. ​
