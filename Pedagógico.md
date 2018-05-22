@@ -12,7 +12,7 @@ Con base a los planes educativos del país se definen los detalles más importan
 
 Los DBAs son un conjunto de aprendizajes que tienen derecho a recibir los niños y jóvenes. Hacen parte del sistema educativo colombiano. Esto concierne a todos los estudiantes desde transición hasta undécimo.​ Estos plantean elementos para la construcción de rutas de aprendizaje año a año de educación, y pueden ser utilizados para el desarrollo de propuestas curriculares.​
 
-##### 1.1 Grado Transición:
+**1.1 Grado Transición:**
 * Toma de decisiones​
 * Se apropia de hábitos y prácticas ​
 * Identifica y valora las características corporales y emocionales en sí mismo y en los demás​
@@ -40,7 +40,7 @@ La pedagogía activa hace parte de los modelos educativos no convencionales que 
 * Incentiva la reacción y el conocimiento​
 * Estudiante resulta como el sujeto activo y el profesor únicamente como mediador​
 
-##### 3.1. Algunas pedagogías activas:
+**3.1. Algunas pedagogías activas:**
 * **Método Montessori:** Niños absorben como esponjas, aprenden de manera expontánea. Educador ejerce una figura de guía (propone desafíos, cambios y/o novedades)​
 * **Método Decroly:** Después del Montessori, se basa en actividad colectiva e individual de los niños. Importancia a la lectura ideovisual y al ambiente.​
 * **Sistema de Winnetka:** Carácter colectivo con actividades experimentales.​
@@ -56,7 +56,8 @@ Ahora, se hace un bagaje al currículo educativo de algunos de los lugares más 
 
 #### 1. Finlandia
 
-##### Mejor sistema de educación de mundo.
+**Mejor sistema de educación de mundo.**
+
 * La importancia del alumno frente a la adquisición de conocimientos.​
 * Un entorno acogedor​
 * Contenidos adaptados al ritmo de aprendizaje​
@@ -67,26 +68,27 @@ Ahora, se hace un bagaje al currículo educativo de algunos de los lugares más 
 * Materiales de calidad para la enseñanza​
 * Libertad para enseñar
 
-##### Tres etapas de educación formal:
+**Tres etapas de educación formal:**
 La ley establece que la educación es obligatoria y gratuita para todos los niños desde los 7 hasta los 16 años.
 
 * **Educación Básica:** Es obligatoria y común para todos.​
 * **​Educación Secundaria:** Tiene un enfoque académico o profesional.​
 ​* **Educación Superior​:** Impartida en las universidades y escuelas politécnicas. ​
-##### Currículo de educación infantil en Finlandia
+
+**Currículo de educación infantil en Finlandia**
 
 **Educación y el Cuidado de la Infancia (1 a 6 años)**
 **Objetivos:**​
 Completar satisfactoriamente las necesidades de cuidado que tiene el niño/a a lo largo del día.​
 Proporcionar al niño/a todo lo necesario para alcanzar una serie de objetivos. ​
 
-###### Educación Pre-escolar (6 a 7 años)
+**Educación Pre-escolar (6 a 7 años)**
 **Objetivos:​**
 * Los niños se interesarán por la naturaleza y se formarán una idea de su dependencia con respecto a ella y de su responsabilidad tanto sobre la naturaleza como sobre el entorno artificial.​
 * Promover la positividad y optimismo ante un auto-concepto del niño/a, además de fomentar las aptitudes para aprender a aprender.​
 * Conseguirán obtener capacidades y habilidades teniendo un aprendizaje basado generalmente en el juego.​
 ​
-##### Temas básicos de la educación infantil en Finlandia
+**Temas básicos de la educación infantil en Finlandia**
 Finlandia obtuvo la mejor puntuación en las tres asignaturas evaluadas: Matemáticas, Lectura y Ciencias. ​El objetivo de las pruebas no es comprobar la cantidad de conocimientos asimilados por los estudiantes, sino la calidad de los mismos y la capacidad de los adolescentes para aplicarlos en la vida real, más allá de la académica.
 
 * **Lenguaje e interacción:** Es el de fomentar el interés del niño/a de experimentar con el lenguaje verbal y escrito. Considera importante apoyarse en el juego, en las rimas y en varias formas de texto escrito. ​
@@ -111,7 +113,7 @@ Finlandia obtuvo la mejor puntuación en las tres asignaturas evaluadas: Matemá
 * Master​
 * PhD
 
-##### Kindergarten
+**Kindergarten**
 Es opcional y se da con el objetivo de facilitar el ingreso a la escuela a los 6 años. Al final, 97% de los niños acceden a esto.​ Se puede dar de diferentes maneras:​
 
 * 6 meses a 3 años en ”Cradle houses” ​
@@ -119,7 +121,7 @@ Es opcional y se da con el objetivo de facilitar el ingreso a la escuela a los 6
 * 0-6 años en ”Childrens houses” ​
 * 0-3 años en: Daycare in private home, typically 3-6 children ”day care home”​
 
-##### Objetivos del currículo nacional
+**Objetivos del currículo nacional**
 
 * **Desarrollo múltiple del niño: **Todas las habilidades y el potencial del niño se dan a desarrollar.​
 * **Competencias sociales:** Con énfasis en la creación de lazos de amistad.​
@@ -129,7 +131,8 @@ Es opcional y se da con el objetivo de facilitar el ingreso a la escuela a los 6
 * **Expresión cultural y valores:** Los educadores son libres de creencias.​
 * **Matemáticas:** Enseñanza de los números.
 
-##### Primaria y Básica Secundaria
+**Primaria y Básica Secundaria**
+
 * Educación Pública (Folkeskole), Privada, residencial (Efterskoler) y colegios especiales. ​
 * Provee al estudiante de conocimiento acerca de áreas específicas y los prepara para el futuro (Rol de ciudadado en una sociedad demócrata).​
 * Educación pública se basa en la filosofía de educación diferencial.​
@@ -137,14 +140,15 @@ Es opcional y se da con el objetivo de facilitar el ingreso a la escuela a los 6
 * En el colegio público los exámenes son nacionales y se realizan en computador (grado 2 a 8)​
 * Los colegios privados se diferencian por seguir una filosofía, una pedagogía especial o una creencia religiosa.
 
-###### Competencias en matemáticas (Primaria y BS)
+**Competencias en matemáticas (Primaria y BS)**
+
 Año 1: Números del 1 al 10, Ordenar los números del 1 al 20. Operaciones básicas y noción del tiempo​
 Año 2: Multiplicación y división. Descripción de una posición, pictogramas, comparación de distancias, contar del 1 al 100 y diagrama de barras.​
 Año 3: Figuras geométricas, fracciones, áreas y volúmenes​
 Año 4: Noción de decimales, porcentajes, y creación de figuras en 3D y 2D.​
 Año 5: Zonas horarias, sistemas coordenados, operaciones matemáticas con números mayores a 99999, inicio de resolución de problemas con contexto social.
 
-###### Competencias en lenguaje (Primaria y BS)
+**Competencias en lenguaje (Primaria y BS)**
 
 * **Kindergarten:** El alfabeto, sonido, vocabulario de animales y comida, conocer la familia y los colores.​
 * **Año 1:** Sentencias, artículos, verbos, uso del diccionario, pronombres y uso de comas.​
@@ -155,15 +159,15 @@ Año 5: Zonas horarias, sistemas coordenados, operaciones matemáticas con núme
 
 #### 3. Argentina
 
-#####Políticas -LEY N° 26.206
+**Políticas -LEY N° 26.206**
 
 **ARTÍCULO 2°.**- La educación y el conocimiento son un bien público y un derecho personal y social, garantizados por el Estado.​
 **ARTÍCULO 18.**- La Educación Inicial constituye una unidad pedagógica y comprende a los/as niños/as desde los cuarenta y cinco (45) días hasta los cinco (5) años de edad inclusive, siendo obligatorio el último año.​
 **ARTÍCULO 26.**- La Educación Primaria es obligatoria y constituye una unidad pedagógica y organizativa destinada a la formación de los/as niños/as a partir de los seis (6) años de edad.
 
-##### Diseño curricular programa Buenos Aires
+**Diseño curricular programa Buenos Aires**
 
-###### 1. Tecnología enfocada al software​
+**1. Tecnología enfocada al software​**
 **Propósitos:**​
 * Variedades de situaciones didácticas que permitan a los alumnos interactuar con las computadores y sus software de forma tal que, mediante el uso , la experimentación y la producción de tareas, se promuevan las competencias básicas esperables en el primer ciclo.​
 * Múltiples situaciones escolares en las cuales se utilicen herramientas informáticas, como los procesadores de textos y sus graficadores, que permitan a los alumnos incorporar a sus prácticas escolares herramientas de producción textual y gráfica de uso frecuente.
@@ -172,7 +176,7 @@ Año 5: Zonas horarias, sistemas coordenados, operaciones matemáticas con núme
 * Acceder a las computadores de forma autónoma, operando adecuadamente las rutas de encendido y apagado de los equipos, seleccionando y ejecutando por sí mismos los programas de uso habitual.​
 * Comprender y utilizar un lenguaje técnico informático mínimo de las partes observables de la computadora para comunicar sus ideas entre pares o a los docentes.
 
-###### 2. Matemáticas
+**2. Matemáticas**
 **Propósitos:**
 * Fomentar la interacción entre los alumnos para que aprendan a cooperar, a asumir responsabilidades para una tarea en común, participando de ésta manera en la producción colectiva del conocimiento matemático en el aula.​
 * Crear las condiciones que permitan a los alumnos participar en la resolución de problemas sin que el éxito inmediato sea el objetivo central, valorando en su lugar de intercambio, la discusión, al análisis de los aciertos y los errores como parte del proceso de resolución.
